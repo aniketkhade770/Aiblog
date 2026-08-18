@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neural Ledger | AI Blog</title>
+    <meta
+      name="description"
+      content="Latest insights on Agentic AI, MCP servers, LangGraph and LlamaIndex through a modern AI blog experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">N</div>
+        <span>Neural Ledger</span>
+      </div>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#trends">Trends</a>
+        <a href="#insights">Insights</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#latest">Read Latest</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI RESEARCH • WEEKLY DIGEST</p>
+          <h1>Build the future with <span>agentic systems</span> and next-gen AI workflows.</h1>
+          <p class="subtext">
+            Explore how modern AI stacks are moving from chat interfaces to autonomous agents,
+            protocol-driven integrations, and resilient orchestration frameworks.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#latest">Explore Articles</a>
+            <a class="btn btn-secondary" href="#about">Why It Matters</a>
+          </div>
+
+          <ul class="stats">
+            <li><strong>24K+</strong><span>Readers</span></li>
+            <li><strong>120+</strong><span>Analyses</span></li>
+            <li><strong>8 min</strong><span>Avg read</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="image-shell">
+            <img src="images/hero-ai.svg" alt="AI strategy illustration" />
+          </div>
+        </div>
+      </section>
+
+      <section class="topic-strip" id="trends">
+        <div class="topic-pill">Agentic AI</div>
+        <div class="topic-pill">MCP Servers</div>
+        <div class="topic-pill">LangGraph</div>
+        <div class="topic-pill">LlamaIndex</div>
+        <div class="topic-pill">AI Ops</div>
+      </section>
+
+      <section class="featured" id="latest">
+        <div class="section-head reveal">
+          <p class="eyebrow">LATEST TOPICS</p>
+          <h2>What leading teams are building now</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="blog-card reveal">
+            <img src="images/agentic-ai.svg" alt="Agentic AI workflow" />
+            <div class="card-body">
+              <span class="tag tag-purple">Agentic AI</span>
+              <h3>From copilots to autonomous agents: what changes in production</h3>
+              <p>
+                As agent frameworks mature, product teams are shifting from one-shot prompts to
+                memory-rich systems with task loops, guardrails, and human escalation paths.
+              </p>
+              <a href="#insights" class="read-more">Read article</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal">
+            <img src="images/mcp-graph.svg" alt="MCP servers and tools" />
+            <div class="card-body">
+              <span class="tag tag-cyan">MCP</span>
+              <h3>Why model context protocols are becoming the connector layer for AI</h3>
+              <p>
+                Standardized tool access is reducing integration overhead, making AI apps easier to
+                scale across internal APIs, data stores, and domain systems.
+              </p>
+              <a href="#insights" class="read-more">Read article</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal">
+            <img src="images/langgraph.svg" alt="LangGraph orchestration" />
+            <div class="card-body">
+              <span class="tag tag-green">LangGraph</span>
+              <h3>Graph-based orchestration is unlocking more reliable multi-step reasoning</h3>
+              <p>
+                Directed workflows and stateful memory allow teams to define explicit execution paths
+                without sacrificing flexibility in complex AI tasks.
+              </p>
+              <a href="#insights" class="read-more">Read article</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="insights" id="insights">
+        <div class="insight-panel reveal">
+          <div class="panel-copy">
+            <p class="eyebrow">FIELD NOTE</p>
+            <h2>Why the next wave of AI products feels more like operating systems</h2>
+            <p>
+              The winning platforms combine memory, orchestration, interfaces, and secure tool access.
+              That shift is turning AI from a feature into an execution layer inside product teams.
+            </p>
+            <div class="mini-actions">
+              <a class="btn btn-primary" href="#about">Learn More</a>
+              <button class="btn btn-secondary" type="button">Download Brief</button>
+            </div>
+          </div>
+
+          <div class="metrics-panel">
+            <div class="metric-card">
+              <span>AI adoption</span>
+              <strong>71%</strong>
+              <small>of teams piloting autonomous workflows</small>
+            </div>
+            <div class="metric-card accent">
+              <span>Tool routing</span>
+              <strong>3.8x</strong>
+              <small>faster iteration with protocol-based systems</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-copy reveal">
+          <p class="eyebrow">ABOUT THE BLOG</p>
+          <h2>Insight for builders, operators, and AI decision-makers.</h2>
+          <p>
+            From enterprise architecture to developer workflows, we break down the patterns behind
+            modern AI systems, showing how teams turn research into durable production value.
+          </p>
+        </div>
+
+        <div class="feature-list reveal">
+          <div class="feature-item">
+            <span class="feature-badge">01</span>
+            <div>
+              <h3>Practical strategies</h3>
+              <p>Frameworks, guardrails, and design patterns that work in real systems.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-badge">02</span>
+            <div>
+              <h3>Architecture thinking</h3>
+              <p>Patterns for memory, routing, tool orchestration, and evaluation loops.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-badge">03</span>
+            <div>
+              <h3>Fresh signal</h3>
+              <p>Coverage aligned with the most active product and research conversations.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Neural Ledger. Built for the next generation of AI products.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#trends">Topics</a>
+        <a href="#latest">Articles</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

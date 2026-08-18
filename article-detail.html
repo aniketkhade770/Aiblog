@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Article Detail | Neural Ledger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">N</div>
+        <span>Neural Ledger</span>
+      </div>
+
+      <nav class="nav">
+        <a href="intex.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="article-detail.html">Detail</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <a class="btn btn-primary" href="articles.html">See All Posts</a>
+    </header>
+
+    <main style="width: min(980px, calc(100% - 40px)); margin: 0 auto; padding: 50px 0 80px;">
+      <article class="blog-post reveal">
+        <p class="eyebrow">AGENTIC AI</p>
+        <h1 style="font-size: clamp(2.5rem, 4vw, 4.2rem); line-height: 1.02; letter-spacing: -0.05em; margin: 0 0 18px;">The architecture behind agentic systems that actually ship</h1>
+        <img src="images/agentic-ai.svg" alt="Agentic AI architecture" style="border-radius: 24px; border: 1px solid rgba(148,163,184,0.2); margin-bottom: 28px;" />
+
+        <p class="subtext" style="margin-top:0; max-width: none;">
+          The newest generation of AI products is less about answering questions and more about taking actions within a structured environment. That shift requires memory, orchestration, tool routing, and policy boundaries.
+        </p>
+
+        <p style="color: var(--muted); line-height: 1.9; font-size: 1.04rem;">
+          Agentic AI systems are built to interpret context, decide on the next step, call tools when needed, and keep feedback loops tight enough to recover from mistakes. In practice, that means product teams must think beyond prompts and model quality, and instead design stateful execution paths.
+        </p>
+
+        <p style="color: var(--muted); line-height: 1.9; font-size: 1.04rem;">
+          A resilient stack usually includes a planner, memory layer, tool interface, supervisor, and observability. The result is a system that feels more like a workflow engine than a chatbot. This is where protocols such as MCP and orchestration frameworks like LangGraph become essential.
+        </p>
+
+        <div class="mini-actions" style="margin-top: 30px;">
+          <a class="btn btn-primary" href="articles.html">Read More Articles</a>
+          <a class="btn btn-secondary" href="intex.html">Return Home</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Neural Ledger.</p>
+      <div class="footer-links">
+        <a href="intex.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="about.html">About</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
